@@ -8,6 +8,9 @@
     3. this is still a list thing. 
 
 **This is not a Code Block, I couldn't figure that out**
+![](https://pathdiscoveries.files.wordpress.com/2014/05/snow-leopards-l.jpg)
+
+`code inline span`
 
 ---
 
@@ -19,9 +22,8 @@ what is a horizontal rule tho?
 
 ---
 
-[[my internal link|internal-ref]] what is this though?
-
-<strong>**this is really cool** *but am I even doing it right?*
+[[my internal link|internal-ref]] what is this tho
+**this is really cool** *but am I even doing it right?*
 
 __can i use either and do i have to end in strong?__<strong>
 
